@@ -4,29 +4,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vivek Sharma — DevOps Engineer Portfolio</title>
+    <title>Vivek Sharma — Associate DevOps Engineer</title>
+
+    <!-- Canonical & SEO Meta -->
+    <link rel="canonical" href="https://rimuru2725.github.io/">
+    <meta name="description"
+        content="Portfolio of Vivek Sharma, Associate DevOps Engineer at msg global solutions in Bengaluru. Focused on CI/CD workflows, deployment automation, release engineering, and cloud-native software delivery.">
+    <meta name="keywords"
+        content="Vivek Sharma, Associate DevOps Engineer, DevOps, CI/CD, GitLab CI/CD, Cloud Engineering, Platform Engineering, Deployment Automation, Release Engineering, Portfolio, msg global solutions">
+    <meta name="author" content="Vivek Sharma">
+    <meta name="theme-color" content="#050816">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Vivek Sharma — Associate DevOps Engineer">
+    <meta property="og:description"
+        content="Associate DevOps Engineer working on CI/CD workflows, deployment automation, and release engineering for enterprise banking software.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rimuru2725.github.io/">
+    <meta property="og:site_name" content="Vivek Sharma">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Vivek Sharma — Associate DevOps Engineer">
+    <meta name="twitter:description"
+        content="Associate DevOps Engineer working on CI/CD workflows, deployment automation, and release engineering for enterprise banking software.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
     <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
 
     <!-- Bootstrap Icons -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-
-    <!-- Favicon -->
-    <link rel="icon" href="data:,">
-
-    <!-- SEO Meta -->
-    <meta name="description"
-        content="Vivek Sharma — DevOps Engineer focused on cloud engineering, automation, and platform reliability.">
-    <meta name="keywords" content="Vivek Sharma, Full Stack Developer, Web Development, Portfolio, Java, Python, C++">
-    <meta name="author" content="Vivek Sharma">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Vivek Sharma — DevOps Engineer">
-    <meta property="og:description" content="Portfolio of Vivek Sharma — DevOps & Cloud Engineer focused on automation and platform engineering.">
-    <meta property="og:type" content="website">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -34,17 +50,40 @@
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Vivek Sharma",
-      "jobTitle": "DevOps Engineer",
+      "jobTitle": "Associate DevOps Engineer",
       "worksFor": {
         "@type": "Organization",
-        "name": "msg global Solutions"
+        "name": "msg global solutions",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bengaluru",
+          "addressCountry": "IN"
+        }
       },
-      "url": "https://rimuru2725.github.io",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Chandigarh Group of Colleges, Landran"
+      },
+      "email": "mailto:vikysharma644@gmail.com",
+      "url": "https://rimuru2725.github.io/",
       "sameAs": [
         "https://github.com/rimuru2725",
         "https://www.linkedin.com/in/vivek-sharma-06219a28b/"
       ],
-      "knowsAbout": ["DevOps", "Cloud Engineering", "AWS", "Kubernetes", "Docker", "Terraform", "GitLab CI/CD", "Python", "Node.js"]
+      "knowsAbout": [
+        "DevOps Engineering",
+        "CI/CD",
+        "GitLab CI/CD",
+        "Deployment Automation",
+        "Release Engineering",
+        "Cloud Engineering",
+        "Platform Engineering",
+        "Docker",
+        "Kubernetes",
+        "Python",
+        "Node.js",
+        "Java"
+      ]
     }
     </script>
 
@@ -52,96 +91,115 @@
 </head>
 
 <body>
-    <!-- Three.js Canvas -->
-    <canvas id="heroCanvas"></canvas>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Custom Cursor -->
-    <div class="cursor-dot" id="cursorDot"></div>
-    <div class="cursor-ring" id="cursorRing"></div>
+    <!-- Ambient Background Canvas -->
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+    <!-- Custom Cursor (fine pointer only) -->
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
 
     <!-- Scroll Progress -->
-    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
     <!-- ============ NAVIGATION ============ -->
-    <nav class="nav" id="navbar">
+    <nav class="nav" id="navbar" aria-label="Primary navigation">
         <div class="nav-bar">
-            <a class="nav-logo" href="#home">V<span>.</span></a>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"
-                aria-controls="navLinks">
-                <span></span><span></span><span></span>
-            </button>
+            <a class="nav-logo" href="#home" aria-label="Vivek Sharma home">V<span>.</span></a>
+            <div class="nav-mobile-actions">
+                <button class="nav-icon-btn nav-mobile-theme" id="btnThemeToggleMobile" type="button"
+                    aria-label="Toggle color theme" title="Toggle theme">
+                    <i class="bi bi-palette-fill" aria-hidden="true"></i>
+                </button>
+                <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu"
+                    aria-expanded="false" aria-controls="navLinks">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
         </div>
         <div class="nav-links" id="navLinks">
             <a href="#home" class="nav-link active" data-section="home">Home</a>
             <a href="#about" class="nav-link" data-section="about">About</a>
             <a href="#journey" class="nav-link" data-section="journey">Experience</a>
             <a href="#skills" class="nav-link" data-section="skills">Skills</a>
-            <a href="#infrastructure" class="nav-link" data-section="infrastructure">Pipeline</a>
+            <a href="#infrastructure" class="nav-link" data-section="infrastructure">Workflow</a>
             <a href="#projects" class="nav-link" data-section="projects">Projects</a>
             <a href="#contact" class="nav-link" data-section="contact">Contact</a>
-            <a href="https://drive.google.com/file/d/1s27WrxsVYWHomYKZEhq-xdw8_v-rSieZ/view?usp=sharing" id="navResume" class="nav-link" data-section="resume" target="_blank">Resume</a>
+            <a href="https://drive.google.com/file/d/1s27WrxsVYWHomYKZEhq-xdw8_v-rSieZ/view?usp=sharing"
+                id="navResume" class="nav-link" target="_blank" rel="noopener noreferrer">Resume</a>
         </div>
         <div class="nav-controls">
-            <button class="nav-icon-btn" id="btnTerminalToggle" title="DevOps Shell (Ctrl + ~)">
-                <i class="bi bi-terminal-fill"></i>
+            <a href="#infrastructure" class="nav-icon-btn" title="Interactive Delivery Workflow"
+                aria-label="Jump to interactive delivery workflow">
+                <i class="bi bi-diagram-3-fill" aria-hidden="true"></i>
+            </a>
+            <button class="nav-icon-btn" id="btnCmdPaletteToggle" type="button"
+                title="Quick Navigation (Ctrl + K)" aria-label="Open quick navigation palette">
+                <i class="bi bi-command" aria-hidden="true"></i>
             </button>
-            <button class="nav-icon-btn" id="btnCmdPaletteToggle" title="Command Palette (Ctrl + K)">
-                <i class="bi bi-command"></i>
+            <button class="nav-icon-btn" id="btnThemeToggle" type="button"
+                title="Toggle color theme" aria-label="Toggle color theme">
+                <i class="bi bi-palette-fill" aria-hidden="true"></i>
             </button>
-            <button class="nav-icon-btn" id="btnThemeToggle" title="Toggle Theme">
-                <i class="bi bi-palette-fill"></i>
-            </button>
-            <button class="nav-icon-btn" id="btnSoundToggle" title="Toggle Sound Haptics">
-                <i class="bi bi-volume-mute-fill"></i>
+            <button class="nav-icon-btn" id="btnSoundToggle" type="button"
+                title="Toggle UI sound cues" aria-label="Toggle UI sound cues" aria-pressed="false">
+                <i class="bi bi-volume-mute-fill" aria-hidden="true"></i>
             </button>
         </div>
     </nav>
 
-    <main>
+    <main id="main-content">
         <!-- ============ HERO ============ -->
         <section id="home" class="hero">
-            <div class="hero-glow hero-glow--green"></div>
-            <div class="hero-glow hero-glow--teal"></div>
+            <div class="hero-glow hero-glow--green" aria-hidden="true"></div>
+            <div class="hero-glow hero-glow--teal" aria-hidden="true"></div>
             <div class="hero-inner">
                 <div class="hero-content">
                     <div class="hero-badge" id="heroBadge">
-                        <span class="badge-pulse"></span>
-                        <span>🟢 DevOps Engineer @ msg global Solutions</span>
+                        <span class="badge-pulse" aria-hidden="true"></span>
+                        <span>Associate DevOps Engineer &nbsp;|&nbsp; msg global solutions</span>
                     </div>
                     <h1 class="hero-title" id="heroTitle">
-                        Hello, I'm <span class="gradient-text">Vivek</span>
+                        Hi, I'm <span class="gradient-text">Vivek Sharma.</span>
                     </h1>
-                    <div class="hero-typed" id="heroTyped">
-                        <span class="typed-text"></span>
+                    <h2 class="hero-role" id="heroRole">Associate DevOps Engineer</h2>
+                    <div class="hero-typed" id="heroTyped" aria-live="polite">
+                        <span class="typed-prefix">Focusing on</span>
+                        <span class="typed-text">CI/CD &amp; Delivery Automation</span>
                     </div>
                     <p class="hero-desc" id="heroDesc">
-                        Turning infrastructure into software through automation, cloud engineering, and modern DevOps practices.
+                        I work on CI/CD workflows, deployment automation, and release engineering for enterprise banking software, with a growing interest in the intersection of software development and cloud infrastructure.
                     </p>
                     <div class="hero-actions" id="heroActions">
                         <a href="#projects" class="btn btn--primary" id="btnViewWork">
-                            <span>View My Work</span>
-                            <i class="bi bi-arrow-right"></i>
+                            <span>View Selected Work</span>
+                            <i class="bi bi-arrow-right" aria-hidden="true"></i>
                         </a>
-                        <button class="btn btn--secondary" id="btnHeroCLI">
-                            <i class="bi bi-terminal"></i>
-                            <span>Launch CLI Shell</span>
-                        </button>
-                        <a href="https://drive.google.com/file/d/1s27WrxsVYWHomYKZEhq-xdw8_v-rSieZ/view?usp=sharing" class="btn btn--glass" id="btnResume" target="_blank">
-                            <span>Resume</span>
-                            <i class="bi bi-file-earmark-person"></i>
+                        <a href="#journey" class="btn btn--secondary" id="btnExploreExp">
+                            <i class="bi bi-briefcase" aria-hidden="true"></i>
+                            <span>Explore Experience</span>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1s27WrxsVYWHomYKZEhq-xdw8_v-rSieZ/view?usp=sharing"
+                            class="btn btn--glass" id="btnResume" target="_blank" rel="noopener noreferrer">
+                            <span>View Resume</span>
+                            <i class="bi bi-file-earmark-person" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
                 <div class="hero-visual" id="heroVisual">
-                    <img src="screenshots/hero_developer.png" alt="Vivek — Developer Illustration" class="hero-img">
+                    <img src="screenshots/hero_developer.webp"
+                        alt="Vivek Sharma at a developer workstation"
+                        width="880" height="704" fetchpriority="high" decoding="async"
+                        class="hero-img">
                 </div>
             </div>
-            <div class="scroll-hint" id="scrollHint">
-                <div class="mouse-icon">
+            <a href="#about" class="scroll-hint" id="scrollHint" aria-label="Scroll to About section">
+                <div class="mouse-icon" aria-hidden="true">
                     <div class="mouse-wheel"></div>
                 </div>
                 <span>Scroll Down</span>
-            </div>
+            </a>
         </section>
 
         <!-- ============ ABOUT ============ -->
@@ -155,39 +213,44 @@
 
                 <div class="about-grid">
                     <div class="about-text">
-                        <p class="about-lead">Engineer who enjoys solving infrastructure problems through automation and scalable cloud technologies</p>
-                        <p class="about-body">I graduated with a B.Tech in Computer Science Engineering from Chandigarh Group of Colleges, Landran (2026, CGPA: 8.4). I enjoy designing CI/CD pipelines, containerizing applications, provisioning cloud infrastructure with Terraform, and improving deployment reliability. My recent experience includes an internship and now a full-time role at msg global Solutions focused on cloud & infrastructure automation.</p>
+                        <p class="about-lead">Building reliable delivery workflows while growing across software and cloud infrastructure.</p>
+                        <p class="about-body">
+                            I'm a B.Tech Computer Science &amp; Engineering graduate from Chandigarh Group of Colleges, Landran (2026, CGPA: 8.45/10), currently working full-time as an Associate DevOps Engineer at msg global solutions in Bengaluru, India.
+                        </p>
+                        <p class="about-body">
+                            My day-to-day work focuses on CI/CD workflows, deployment automation, release processes, and vulnerability reporting support for an enterprise banking product suite. I started my internship at msg global solutions working with SAP backend technologies (ABAP and RAP) before transitioning into the infrastructure and DevOps team. Over time, my goal is to become a software-oriented Cloud/Platform Engineer who can build both applications and the systems used to deliver and operate them reliably.
+                        </p>
 
                         <div class="highlights">
                             <div class="highlight-card">
-                                <div class="highlight-icon"><i class="bi bi-gear-fill"></i></div>
-                                <span>⚙️ Automation First</span>
+                                <div class="highlight-icon" aria-hidden="true"><i class="bi bi-gear-wide-connected"></i></div>
+                                <span>CI/CD &amp; Release Automation</span>
                             </div>
                             <div class="highlight-card">
-                                <div class="highlight-icon"><i class="bi bi-cloud-fill"></i></div>
-                                <span>☁️ Cloud Native</span>
+                                <div class="highlight-icon" aria-hidden="true"><i class="bi bi-cloud"></i></div>
+                                <span>Cloud &amp; Platform Engineering Focus</span>
                             </div>
                             <div class="highlight-card">
-                                <div class="highlight-icon"><i class="bi bi-graph-up-arrow"></i></div>
-                                <span>🚀 DevOps Engineering</span>
+                                <div class="highlight-icon" aria-hidden="true"><i class="bi bi-code-square"></i></div>
+                                <span>Backend &amp; Full-Stack Curiosity</span>
                             </div>
                             <div class="highlight-card">
-                                <div class="highlight-icon"><i class="bi bi-book-half"></i></div>
-                                <span>📈 Continuous Learning</span>
+                                <div class="highlight-icon" aria-hidden="true"><i class="bi bi-journal-code"></i></div>
+                                <span>Practical, Incremental Growth</span>
                             </div>
                         </div>
 
                         <div class="social-row">
-                            <a href="https://github.com/rimuru2725" target="_blank" class="social-btn"
-                                aria-label="GitHub">
-                                <i class="bi bi-github"></i>
+                            <a href="https://github.com/rimuru2725" target="_blank" rel="noopener noreferrer"
+                                class="social-btn" aria-label="GitHub profile">
+                                <i class="bi bi-github" aria-hidden="true"></i>
                             </a>
                             <a href="https://www.linkedin.com/in/vivek-sharma-06219a28b/" target="_blank"
-                                class="social-btn" aria-label="LinkedIn">
-                                <i class="bi bi-linkedin"></i>
+                                rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn profile">
+                                <i class="bi bi-linkedin" aria-hidden="true"></i>
                             </a>
-                            <a href="mailto:vikysharma644@gmail.com" class="social-btn" aria-label="Email">
-                                <i class="bi bi-envelope-fill"></i>
+                            <a href="mailto:vikysharma644@gmail.com" class="social-btn" aria-label="Send email">
+                                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
                             </a>
                         </div>
                     </div>
@@ -195,113 +258,100 @@
                     <div class="about-visual">
                         <div class="profile-card-3d" id="profileCard">
                             <div class="profile-card-inner">
-                                <img src="screenshots/image.jpg" alt="Vivek Sharma — Full Stack Developer"
+                                <img src="screenshots/image.webp"
+                                    alt="Portrait graphic of Vivek Sharma"
+                                    width="760" height="1350" loading="lazy" decoding="async"
                                     class="profile-img">
-                                <div class="profile-card-glow"></div>
+                                <div class="profile-card-glow" aria-hidden="true"></div>
                                 <div class="profile-overlay">
                                     <h3>Vivek Sharma</h3>
-                                    <p>Full Stack Developer</p>
+                                    <p>Associate DevOps Engineer</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Stats -->
-                <div class="stats-grid" id="statsGrid">
+                <!-- Verified Profile Snapshot -->
+                <div class="stats-grid" id="statsGrid" aria-label="Verified profile snapshot">
                     <div class="stat-card">
                         <div class="stat-value">2026</div>
-                        <div class="stat-label">Year of Graduation</div>
+                        <div class="stat-label">B.Tech CSE Graduation</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-value" data-count="10">0</div>
-                        <div class="stat-label">Projects Completed</div>
+                        <div class="stat-value">8.45<span class="stat-denom">/10</span></div>
+                        <div class="stat-label">Official CGPA</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-value" data-count="7">0</div>
-                        <div class="stat-label">Certifications</div>
+                        <div class="stat-value stat-value--text">Feb–Aug 2026</div>
+                        <div class="stat-label">MSG DevOps Internship</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-value" data-count="200">0</div>
-                        <div class="stat-label">Problems Solved (LeetCode)</div>
+                        <div class="stat-value stat-value--text">Aug 2026</div>
+                        <div class="stat-label">Full-Time Role Started</div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ============ JOURNEY / TIMELINE ============ -->
+        <!-- ============ EXPERIENCE TIMELINE ============ -->
         <section id="journey" class="section journey">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Experience</span>
-                    <h2 class="section-title">Professional <span class="gradient-text">Journey</span></h2>
+                    <span class="section-tag">Background</span>
+                    <h2 class="section-title">Experience &amp; <span class="gradient-text">Education</span></h2>
                     <div class="section-line"></div>
                 </div>
 
                 <div class="timeline" id="timeline">
-                    <div class="timeline-track">
+                    <div class="timeline-track" aria-hidden="true">
                         <div class="timeline-track-fill" id="timelineTrackFill"></div>
                     </div>
 
-                    <div class="timeline-item timeline-item--left">
-                        <div class="timeline-dot"><div class="timeline-dot-ping"></div></div>
+                    <article class="timeline-item timeline-item--left">
+                        <div class="timeline-dot" aria-hidden="true"><div class="timeline-dot-ping"></div></div>
                         <div class="timeline-card glass-card">
-                            <span class="timeline-date">2026 – Present</span>
-                            <h3>DevOps Engineer</h3>
-                            <h4>msg global Solutions</h4>
-                            <p>Working on cloud infrastructure, GitLab CI/CD pipelines, Kubernetes deployments, Terraform provisioning, and release automation across production infrastructure teams.</p>
+                            <span class="timeline-date">August 2026 – Present &nbsp;&bull;&nbsp; Full-Time</span>
+                            <h3>Associate DevOps Engineer</h3>
+                            <h4>msg global solutions &nbsp;&bull;&nbsp; Bengaluru, India</h4>
+                            <p>
+                                Working as part of a collaborative infrastructure and DevOps team supporting delivery automation for an enterprise banking product suite. Below are three selected examples of initial work I have contributed to (not an exhaustive list of responsibilities):
+                            </p>
+                            <ul class="timeline-list">
+                                <li>
+                                    <strong>CVE-to-Jira workflow:</strong> Contributed to an automated workflow that gathers high- and critical-severity vulnerability findings from multiple sources, maps affected repositories to appropriate product workstreams, and creates deduplicated Jira tickets.
+                                </li>
+                                <li>
+                                    <strong>Windows deployment automation:</strong> Worked on extending GitLab CI/CD deployment automation to Windows-based on-demand test environments, covering artifact retrieval, application deployment, sequencing, startup validation, and health checks.
+                                </li>
+                                <li>
+                                    <strong>Release automation:</strong> Helped standardize release-branch creation and version-bump workflows across multiple application repositories using reusable GitLab CI templates.
+                                </li>
+                            </ul>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="timeline-item timeline-item--right">
-                        <div class="timeline-dot"><div class="timeline-dot-ping"></div></div>
+                    <article class="timeline-item timeline-item--right">
+                        <div class="timeline-dot" aria-hidden="true"><div class="timeline-dot-ping"></div></div>
                         <div class="timeline-card glass-card">
-                            <span class="timeline-date">Feb 2026 – Aug 2026</span>
-                            <h3>DevOps &amp; Infrastructure Intern</h3>
-                            <h4>msg global Solutions</h4>
-                            <p>Contributed to CI/CD pipelines, Kubernetes deployments, Terraform provisioning, AWS environments, and artifact management with JFrog.</p>
+                            <span class="timeline-date">February 2026 – August 2026 &nbsp;&bull;&nbsp; Internship</span>
+                            <h3>DevOps Engineer Intern</h3>
+                            <h4>msg global solutions &nbsp;&bull;&nbsp; Bengaluru, India</h4>
+                            <p>
+                                Began the internship working on SAP backend technologies, including ABAP, RAP, and OData-related tasks. Subsequently transitioned into the infrastructure and DevOps team supporting the company's enterprise banking product suite, contributing to CI/CD workflows, deployment automation, and release engineering.
+                            </p>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="timeline-item timeline-item--left">
-                        <div class="timeline-dot"><div class="timeline-dot-ping"></div></div>
+                    <article class="timeline-item timeline-item--left">
+                        <div class="timeline-dot" aria-hidden="true"><div class="timeline-dot-ping"></div></div>
                         <div class="timeline-card glass-card">
-                            <span class="timeline-date">Feb 2026 – May 2026</span>
-                            <h3>SAP Backend Intern</h3>
-                            <h4>SAP Business Technology Platform</h4>
-                            <p>Developed backend services using ABAP RAP and OData services within enterprise Agile workflows.</p>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item timeline-item--right">
-                        <div class="timeline-dot"><div class="timeline-dot-ping"></div></div>
-                        <div class="timeline-card glass-card">
-                            <span class="timeline-date">2026</span>
-                            <h3>B.Tech — Computer Science Engineering</h3>
+                            <span class="timeline-date">2022 – 2026 &nbsp;&bull;&nbsp; Education</span>
+                            <h3>B.Tech in Computer Science &amp; Engineering</h3>
                             <h4>Chandigarh Group of Colleges, Landran</h4>
-                            <p>Graduated 2026 — CGPA: 8.4</p>
+                            <p>Graduated in 2026 with an official CGPA of <strong>8.45/10</strong>.</p>
                         </div>
-                    </div>
-
-                    <div class="timeline-item timeline-item--left">
-                        <div class="timeline-dot"><div class="timeline-dot-ping"></div></div>
-                        <div class="timeline-card glass-card">
-                            <span class="timeline-date">2024</span>
-                            <h3>Smart India Hackathon</h3>
-                            <h4>National Finalist</h4>
-                            <p>Qualified as a national finalist collaborating as a backend developer on a real-world problem statement.</p>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item timeline-item--right">
-                        <div class="timeline-dot"><div class="timeline-dot-ping"></div></div>
-                        <div class="timeline-card glass-card">
-                            <span class="timeline-date">2023 – 2025</span>
-                            <h3>Professional Certifications</h3>
-                            <h4>AWS • ML • Node.js • Data Analytics</h4>
-                            <p>Earned industry certifications while building practical cloud and backend engineering skills.</p>
-                        </div>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -310,193 +360,213 @@
         <section id="skills" class="section skills">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Expertise</span>
-                    <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                    <span class="section-tag">Context &amp; Familiarity</span>
+                    <h2 class="section-title">Technical <span class="gradient-text">Landscape</span></h2>
                     <div class="section-line"></div>
                 </div>
+                <p class="section-subtitle">
+                    Grouped by professional environment, team stack exposure, and personal project familiarity — rather than arbitrary proficiency scores.
+                </p>
 
-                <div class="tech-grid">
+                <div class="tech-grid tech-grid--three">
                     <div class="tech-column glass-card">
-                        <h4><i class="bi bi-cloud-fill"></i> Cloud &amp; Infrastructure</h4>
+                        <div class="tech-column-meta">
+                            <span class="tech-tier-badge">Category A</span>
+                            <span class="tech-tier-note">Day-to-day context</span>
+                        </div>
+                        <h3><i class="bi bi-briefcase-fill" aria-hidden="true"></i> Current Professional Environment</h3>
+                        <p class="tech-column-desc">Tools and workflows I regularly contribute around in my current DevOps role.</p>
                         <div class="tech-list">
-                            <span>AWS</span><span>Docker</span><span>Kubernetes</span><span>Helm</span><span>Terraform</span><span>Linux</span><span>Nginx</span>
+                            <span>GitLab CI/CD</span>
+                            <span>AWS</span>
+                            <span>Jira</span>
+                            <span>Deployment Automation</span>
+                            <span>Release Management</span>
+                            <span>Vulnerability Reporting Workflows</span>
+                            <span>Artifact Management</span>
                         </div>
                     </div>
+
                     <div class="tech-column glass-card">
-                        <h4><i class="bi bi-gear-wide-connected"></i> DevOps &amp; Automation</h4>
+                        <div class="tech-column-meta">
+                            <span class="tech-tier-badge">Category B</span>
+                            <span class="tech-tier-note">Team stack &amp; exposure</span>
+                        </div>
+                        <h3><i class="bi bi-layers-fill" aria-hidden="true"></i> Additional Technologies Encountered</h3>
+                        <p class="tech-column-desc">Technologies used across the team's broader infrastructure and application ecosystem that I encounter and continue learning.</p>
                         <div class="tech-list">
-                            <span>GitLab CI/CD</span><span>Shell Scripting</span><span>Git</span><span>JFrog Artifactory</span><span>CI/CD</span>
+                            <span>Docker</span>
+                            <span>Kubernetes / EKS</span>
+                            <span>Helm</span>
+                            <span>Terraform</span>
+                            <span>Linux</span>
+                            <span>JFrog Artifactory</span>
+                            <span>Maven</span>
+                            <span>Gradle</span>
+                            <span>Open Liberty</span>
+                            <span>PostgreSQL</span>
+                            <span>Oracle</span>
+                            <span>DB2</span>
+                            <span>Keycloak</span>
+                            <span>SonarQube</span>
                         </div>
                     </div>
+
                     <div class="tech-column glass-card">
-                        <h4><i class="bi bi-code-slash"></i> Programming</h4>
-                        <div class="tech-list">
-                            <span>Python</span><span>Java</span><span>JavaScript</span><span>C++</span><span>SQL</span><span>ABAP RAP</span>
+                        <div class="tech-column-meta">
+                            <span class="tech-tier-badge">Category C</span>
+                            <span class="tech-tier-note">Projects &amp; coursework</span>
                         </div>
-                    </div>
-                    <div class="tech-column glass-card">
-                        <h4><i class="bi bi-database-fill"></i> Backend &amp; Databases</h4>
+                        <h3><i class="bi bi-code-slash" aria-hidden="true"></i> Programming &amp; Project Familiarity</h3>
+                        <p class="tech-column-desc">Languages and web frameworks used across academic coursework, internship tasks, and personal prototypes.</p>
                         <div class="tech-list">
-                            <span>Flask</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>MySQL</span><span>SQLite</span>
+                            <span>Python</span>
+                            <span>Java</span>
+                            <span>JavaScript / TypeScript</span>
+                            <span>SQL</span>
+                            <span>ABAP / RAP</span>
+                            <span>Flask</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
                         </div>
                     </div>
                 </div>
-
-                <!-- Proficiency Bars -->
-                <div class="proficiency-section" id="proficiencySection">
-                    <h3 class="proficiency-title">Technical Proficiency</h3>
-                    <div class="proficiency-grid">
-                        <div class="proficiency-item">
-                            <div class="proficiency-label">
-                                <span>Frontend Development</span>
-                                <span class="proficiency-pct">85%</span>
-                            </div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-progress="85"></div>
-                            </div>
-                        </div>
-                        <div class="proficiency-item">
-                            <div class="proficiency-label">
-                                <span>Backend Development</span>
-                                <span class="proficiency-pct">80%</span>
-                            </div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-progress="80"></div>
-                            </div>
-                        </div>
-                        <div class="proficiency-item">
-                            <div class="proficiency-label">
-                                <span>Database Management</span>
-                                <span class="proficiency-pct">75%</span>
-                            </div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-progress="75"></div>
-                            </div>
-                        </div>
-                        <div class="proficiency-item">
-                            <div class="proficiency-label">
-                                <span>Cloud Computing</span>
-                                <span class="proficiency-pct">70%</span>
-                            </div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-progress="70"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Certifications -->
-                <div class="certs-grid" id="certsGrid">
-                    <div class="cert-card glass-card">
-                        <div class="cert-icon"><i class="bi bi-patch-check-fill"></i></div>
-                        <h4>AWS Cloud Operations</h4>
-                        <p>Amazon Web Services</p>
-                    </div>
-                    <div class="cert-card glass-card">
-                        <div class="cert-icon"><i class="bi bi-patch-check-fill"></i></div>
-                        <h4>Machine Learning</h4>
-                        <p>SimpliLearn</p>
-                    </div>
-                    <div class="cert-card glass-card">
-                        <div class="cert-icon"><i class="bi bi-patch-check-fill"></i></div>
-                        <h4>Java Programming</h4>
-                        <p>HackerRank ★★★★★</p>
-                    </div>
-                    <div class="cert-card glass-card">
-                        <div class="cert-icon"><i class="bi bi-patch-check-fill"></i></div>
-                        <h4>Problem Solving</h4>
-                        <p>HackerRank ★★★★★</p>
-                    </div>
-                </div>
+            </div>
         </section>
 
-        <!-- ============ INFRASTRUCTURE PIPELINE SHOWCASE ============ -->
+        <!-- ============ INTERACTIVE CI/CD & DELIVERY WORKFLOW ============ -->
         <section id="infrastructure" class="section infrastructure">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">DevOps Architecture</span>
-                    <h2 class="section-title">Live <span class="gradient-text">Infrastructure Pipeline</span></h2>
+                    <span class="section-tag">Reference Walkthrough</span>
+                    <h2 class="section-title">Interactive <span class="gradient-text">CI/CD &amp; Delivery Workflow</span></h2>
                     <div class="section-line"></div>
                 </div>
-                <p class="infra-subtitle">Click any pipeline node to inspect node health, active pods, and live simulated cloud telemetry.</p>
-                
+                <p class="infra-subtitle">
+                    Select any stage (or use Left/Right arrow keys) to explore its purpose, example tools, generic commands, common failures, and typical troubleshooting steps.
+                </p>
+
+                <div class="disclaimer-banner" role="note">
+                    <i class="bi bi-info-circle-fill" aria-hidden="true"></i>
+                    <span>Illustrative engineering workflow. This is not connected to live company infrastructure and contains no live telemetry.</span>
+                </div>
+
                 <div class="pipeline-container">
-                    <div class="pipeline-flow" id="pipelineFlow">
-                        <div class="pipeline-node active" data-node="git">
-                            <div class="node-icon"><i class="bi bi-git"></i></div>
-                            <div class="node-label">GitLab &amp; GitHub</div>
-                            <div class="node-badge">Source Control</div>
-                            <div class="node-status status-online"></div>
-                        </div>
-                        <div class="pipeline-connector"><div class="connector-pulse"></div></div>
-                        <div class="pipeline-node" data-node="cicd">
-                            <div class="node-icon"><i class="bi bi-play-circle-fill"></i></div>
-                            <div class="node-label">GitLab CI/CD</div>
-                            <div class="node-badge">Build &amp; Test</div>
-                            <div class="node-status status-online"></div>
-                        </div>
-                        <div class="pipeline-connector"><div class="connector-pulse"></div></div>
-                        <div class="pipeline-node" data-node="docker">
-                            <div class="node-icon"><i class="bi bi-box-seam-fill"></i></div>
-                            <div class="node-label">Docker &amp; JFrog</div>
-                            <div class="node-badge">Artifact Registry</div>
-                            <div class="node-status status-online"></div>
-                        </div>
-                        <div class="pipeline-connector"><div class="connector-pulse"></div></div>
-                        <div class="pipeline-node" data-node="terraform">
-                            <div class="node-icon"><i class="bi bi-diagram-3-fill"></i></div>
-                            <div class="node-label">Terraform &amp; Helm</div>
-                            <div class="node-badge">IaC Manifests</div>
-                            <div class="node-status status-online"></div>
-                        </div>
-                        <div class="pipeline-connector"><div class="connector-pulse"></div></div>
-                        <div class="pipeline-node" data-node="k8s">
-                            <div class="node-icon"><i class="bi bi-cpu-fill"></i></div>
-                            <div class="node-label">Kubernetes &amp; AWS</div>
-                            <div class="node-badge">Cloud EKS Cluster</div>
-                            <div class="node-status status-online"></div>
-                        </div>
-                        <div class="pipeline-connector"><div class="connector-pulse"></div></div>
-                        <div class="pipeline-node" data-node="monitoring">
-                            <div class="node-icon"><i class="bi bi-activity"></i></div>
-                            <div class="node-label">Prometheus &amp; Grafana</div>
-                            <div class="node-badge">Observability</div>
-                            <div class="node-status status-online"></div>
-                        </div>
+                    <div class="pipeline-flow" id="pipelineFlow" role="tablist" aria-label="CI/CD delivery workflow stages">
+                        <button type="button" class="pipeline-node active" role="tab" id="tab-source"
+                            aria-selected="true" aria-controls="workflowPanel" data-node="source" tabindex="0">
+                            <span class="node-step">01</span>
+                            <span class="node-icon" aria-hidden="true"><i class="bi bi-git"></i></span>
+                            <span class="node-label">Source Control</span>
+                            <span class="node-badge">Git &amp; MRs</span>
+                        </button>
+                        <div class="pipeline-connector" aria-hidden="true"><div class="connector-pulse"></div></div>
+
+                        <button type="button" class="pipeline-node" role="tab" id="tab-build"
+                            aria-selected="false" aria-controls="workflowPanel" data-node="build" tabindex="-1">
+                            <span class="node-step">02</span>
+                            <span class="node-icon" aria-hidden="true"><i class="bi bi-play-circle-fill"></i></span>
+                            <span class="node-label">Build &amp; Test</span>
+                            <span class="node-badge">CI/CD &amp; Tests</span>
+                        </button>
+                        <div class="pipeline-connector" aria-hidden="true"><div class="connector-pulse"></div></div>
+
+                        <button type="button" class="pipeline-node" role="tab" id="tab-security"
+                            aria-selected="false" aria-controls="workflowPanel" data-node="security" tabindex="-1">
+                            <span class="node-step">03</span>
+                            <span class="node-icon" aria-hidden="true"><i class="bi bi-shield-check"></i></span>
+                            <span class="node-label">Security &amp; Artifacts</span>
+                            <span class="node-badge">Scan &amp; Registry</span>
+                        </button>
+                        <div class="pipeline-connector" aria-hidden="true"><div class="connector-pulse"></div></div>
+
+                        <button type="button" class="pipeline-node" role="tab" id="tab-iac"
+                            aria-selected="false" aria-controls="workflowPanel" data-node="iac" tabindex="-1">
+                            <span class="node-step">04</span>
+                            <span class="node-icon" aria-hidden="true"><i class="bi bi-diagram-3-fill"></i></span>
+                            <span class="node-label">Infrastructure Config</span>
+                            <span class="node-badge">Terraform &amp; Helm</span>
+                        </button>
+                        <div class="pipeline-connector" aria-hidden="true"><div class="connector-pulse"></div></div>
+
+                        <button type="button" class="pipeline-node" role="tab" id="tab-deploy"
+                            aria-selected="false" aria-controls="workflowPanel" data-node="deploy" tabindex="-1">
+                            <span class="node-step">05</span>
+                            <span class="node-icon" aria-hidden="true"><i class="bi bi-box-seam-fill"></i></span>
+                            <span class="node-label">Application Deployment</span>
+                            <span class="node-badge">Test Environments</span>
+                        </button>
+                        <div class="pipeline-connector" aria-hidden="true"><div class="connector-pulse"></div></div>
+
+                        <button type="button" class="pipeline-node" role="tab" id="tab-validate"
+                            aria-selected="false" aria-controls="workflowPanel" data-node="validate" tabindex="-1">
+                            <span class="node-step">06</span>
+                            <span class="node-icon" aria-hidden="true"><i class="bi bi-activity"></i></span>
+                            <span class="node-label">Validation &amp; Monitoring</span>
+                            <span class="node-badge">Health &amp; Logs</span>
+                        </button>
                     </div>
 
-                    <!-- Inspector Card -->
-                    <div class="inspector-card glass-card" id="inspectorCard">
+                    <!-- Stage Details Panel -->
+                    <div class="inspector-card glass-card" id="workflowPanel" role="tabpanel"
+                        aria-labelledby="tab-source" tabindex="0">
                         <div class="inspector-header">
                             <div class="inspector-title-wrap">
-                                <span class="inspector-dot"></span>
-                                <h3 id="inspectorTitle">GitLab &amp; GitHub — Source Control &amp; Triggers</h3>
+                                <span class="inspector-step" id="inspectorStep">Stage 01 of 06</span>
+                                <h3 id="inspectorTitle">Source Control</h3>
                             </div>
-                            <span class="inspector-tag" id="inspectorTag">HEALTHY • 100% UPTIME</span>
+                            <span class="inspector-tag">ILLUSTRATIVE EXAMPLE</span>
                         </div>
+
                         <div class="inspector-body">
-                            <div class="inspector-stats">
-                                <div class="stat-box">
-                                    <span class="stat-box-label">Node Uptime</span>
-                                    <span class="stat-box-value" id="inspectorUptime">99.99%</span>
-                                </div>
-                                <div class="stat-box">
-                                    <span class="stat-box-label">Active Triggers</span>
-                                    <span class="stat-box-value" id="inspectorTriggers">12 Webhooks</span>
-                                </div>
-                                <div class="stat-box">
-                                    <span class="stat-box-label">Latency</span>
-                                    <span class="stat-box-value" id="inspectorLatency">14ms</span>
+                            <div class="inspector-purpose">
+                                <h4>Stage Purpose</h4>
+                                <p id="inspectorPurpose">
+                                    Manage versioned source code, enforce branch protections, and review changes through merge requests before automated pipelines run.
+                                </p>
+                            </div>
+
+                            <div class="inspector-tools-wrap">
+                                <h4>Example Tools</h4>
+                                <div class="tech-list" id="inspectorTools">
+                                    <span>Git</span>
+                                    <span>GitLab / GitHub</span>
+                                    <span>Branch Protection</span>
+                                    <span>Merge Requests</span>
                                 </div>
                             </div>
+
                             <div class="inspector-terminal">
                                 <div class="term-header">
-                                    <span>node-stream.log</span>
-                                    <span class="term-live"><i class="bi bi-record-fill"></i> LIVE LOG STREAM</span>
+                                    <span>illustrative-commands.sh</span>
+                                    <span class="term-label">GENERIC SAMPLE &mdash; NOT LIVE OUTPUT</span>
                                 </div>
-                                <pre class="term-content" id="inspectorLogs"><code>[2026-08-05 23:58:01] INFO  git.webhook: Commit push detected on branch 'main' (sha: 7f3a8b2)
-[2026-08-05 23:58:02] INFO  pipeline.runner: Initializing runner pool #42...
-[2026-08-05 23:58:03] SUCCESS repo.sync: Multi-branch repository verification clean. Ready for CI build stage.</code></pre>
+                                <pre class="term-content"><code id="inspectorCommands"># Create a feature or release branch from the main line
+git checkout -b feature/update-config
+
+# Stage, commit, and push for merge request review
+git add .
+git commit -m "chore: update service configuration"
+git push -u origin feature/update-config</code></pre>
+                            </div>
+
+                            <div class="inspector-details-grid">
+                                <div class="inspector-detail-box">
+                                    <h4><i class="bi bi-exclamation-triangle" aria-hidden="true"></i> Common Failure Scenarios</h4>
+                                    <ul id="inspectorFailures">
+                                        <li>Merge conflicts after long-lived feature branches drift from main.</li>
+                                        <li>Commits pushed directly to protected branches or missing required approvals.</li>
+                                        <li>Unintended files or sensitive values accidentally staged in a commit.</li>
+                                    </ul>
+                                </div>
+                                <div class="inspector-detail-box">
+                                    <h4><i class="bi bi-wrench-adjustable" aria-hidden="true"></i> What Engineers Typically Troubleshoot</h4>
+                                    <ul id="inspectorTroubleshoot">
+                                        <li>Rebase or merge latest base branch changes and re-verify conflict resolutions.</li>
+                                        <li>Check repository branch protection rules and required pipeline checks.</li>
+                                        <li>Verify .gitignore rules, commit history, and webhook/trigger configuration.</li>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -509,145 +579,158 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-tag">Portfolio</span>
-                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <h2 class="section-title">Selected Projects &amp; <span class="gradient-text">Personal Prototypes</span></h2>
                     <div class="section-line"></div>
                 </div>
 
                 <div class="project-controls">
-                    <div class="filter-tabs" id="projectFilterTabs">
-                        <button class="filter-btn active" data-filter="all">All Projects</button>
-                        <button class="filter-btn" data-filter="fullstack">AI &amp; Full-Stack</button>
-                        <button class="filter-btn" data-filter="utility">Emergency &amp; Security</button>
+                    <div class="filter-tabs" id="projectFilterTabs" role="group" aria-label="Filter projects by category">
+                        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+                        <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack Web</button>
+                        <button type="button" class="filter-btn" data-filter="utility" aria-pressed="false">Security &amp; Emergency</button>
                     </div>
                     <div class="project-search">
-                        <i class="bi bi-search"></i>
-                        <input type="text" id="projectSearchInput" placeholder="Search by tech or title (e.g., Flask, Express)...">
+                        <label for="projectSearchInput" class="sr-only">Search projects by title or technology</label>
+                        <i class="bi bi-search" aria-hidden="true"></i>
+                        <input type="text" id="projectSearchInput"
+                            placeholder="Search by tech or title (e.g., Flask, Next.js)...">
                     </div>
                 </div>
+
+                <div class="projects-grid" id="projectsGrid">
                     <!-- FitForge -->
-                    <div class="project-card" id="projectFitForge" data-category="fullstack" data-id="fitforge">
-                        <div class="project-card-shimmer"></div>
+                    <article class="project-card" id="projectFitForge" data-category="fullstack" data-id="fitforge">
+                        <div class="project-card-shimmer" aria-hidden="true"></div>
                         <div class="project-img-wrap">
-                            <img src="screenshots/home1.png" alt="FitForge — AI Fitness Platform" loading="lazy">
+                            <img src="screenshots/home1.webp"
+                                alt="FitForge fitness tracking application landing page"
+                                width="1120" height="620" loading="lazy" decoding="async">
+                            <span class="project-status-badge">Personal Project</span>
                         </div>
                         <div class="project-body">
                             <h3>FitForge</h3>
-                            <p class="project-tagline">AI-driven fitness platform with personalized workout and nutrition plans.</p>
-                            <div class="project-section"><strong>The Problem</strong>
-                                <p>Users need tailored plans and easy tracking to stay consistent and healthy.</p>
-                            </div>
-                            <div class="project-section"><strong>My Solution</strong>
-                                <p>Built a Flask backend with ML-powered recommendations and a responsive frontend to track metrics.</p>
+                            <p class="project-tagline">Full-stack fitness tracking app for workouts, health metrics, and nutrition planning.</p>
+                            <div class="project-section">
+                                <strong>Key Capabilities</strong>
+                                <p>Workout logging and history, health metrics with Chart.js analytics, workout suggestions fetched from an external exercise API, and nutrition planning dashboards.</p>
                             </div>
                             <div class="project-tags">
-                                <span>Python</span><span>Flask</span><span>MongoDB</span><span>Chart.js</span>
+                                <span>Python</span><span>Flask</span><span>MongoDB</span><span>Chart.js</span><span>Bootstrap</span>
                             </div>
                             <div class="project-links">
-                                <button class="project-link btn-open-modal" data-id="fitforge"><i class="bi bi-eye"></i> Quick View</button>
-                                <a href="https://github.com/rimuru2725/FitForge" class="project-link" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+                                <button type="button" class="project-link btn-open-modal" data-id="fitforge">
+                                    <i class="bi bi-eye" aria-hidden="true"></i> Details
+                                </button>
+                                <a href="https://github.com/rimuru2725/FitForge" class="project-link"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github" aria-hidden="true"></i> GitHub
+                                </a>
                             </div>
                         </div>
-                    </div>
+                    </article>
 
                     <!-- HealthGuardian -->
-                    <div class="project-card" id="projectHealthGuardian" data-category="utility" data-id="healthguardian">
-                        <div class="project-card-shimmer"></div>
+                    <article class="project-card" id="projectHealthGuardian" data-category="utility" data-id="healthguardian">
+                        <div class="project-card-shimmer" aria-hidden="true"></div>
                         <div class="project-img-wrap">
-                            <img src="screenshots/home2.png" alt="HealthGuardian — Emergency Healthcare" loading="lazy">
+                            <img src="screenshots/home2.webp"
+                                alt="HealthGuardian emergency healthcare prototype home screen"
+                                width="1120" height="512" loading="lazy" decoding="async">
+                            <span class="project-status-badge project-status-badge--proto">Educational Prototype</span>
                         </div>
                         <div class="project-body">
                             <h3>HealthGuardian</h3>
-                            <p class="project-tagline">Emergency healthcare assistant with real-time guidance and hospital mapping.</p>
-                            <div class="project-section"><strong>The Problem</strong>
-                                <p>In emergencies, users need fast access to hospitals and immediate guidance.</p>
+                            <p class="project-tagline">Prototype exploring hospital lookup, SOS alert flows, first-aid guides, and record management.</p>
+                            <div class="project-section">
+                                <strong>Key Capabilities</strong>
+                                <p>OpenStreetMap/Leaflet hospital locator, first-aid guides, CryptoJS-encrypted medical-record prototype, and Twilio SOS flow (falls back to mock mode without credentials).</p>
                             </div>
-                            <div class="project-section"><strong>My Solution</strong>
-                                <p>Integrated mapping APIs, Twilio alerts, and a resilient backend for quick SOS workflows.</p>
-                            </div>
+                            <p class="project-note">Educational prototype only &mdash; not a verified emergency response or medical diagnosis service.</p>
                             <div class="project-tags">
-                                <span>Node.js</span><span>Express</span><span>OpenStreetMap</span><span>Twilio</span>
+                                <span>Node.js</span><span>Express</span><span>SQLite</span><span>OpenStreetMap / Leaflet</span><span>Twilio</span><span>CryptoJS</span>
                             </div>
                             <div class="project-links">
-                                <button class="project-link btn-open-modal" data-id="healthguardian"><i class="bi bi-eye"></i> Quick View</button>
-                                <a href="https://github.com/rimuru2725/HealthGuardian" class="project-link" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+                                <button type="button" class="project-link btn-open-modal" data-id="healthguardian">
+                                    <i class="bi bi-eye" aria-hidden="true"></i> Details
+                                </button>
+                                <a href="https://github.com/rimuru2725/HealthGuardian" class="project-link"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github" aria-hidden="true"></i> GitHub
+                                </a>
                             </div>
                         </div>
-                    </div>
+                    </article>
 
                     <!-- ZipLink -->
-                    <div class="project-card" id="projectZipLink" data-category="utility" data-id="ziplink">
-                        <div class="project-card-shimmer"></div>
+                    <article class="project-card" id="projectZipLink" data-category="utility" data-id="ziplink">
+                        <div class="project-card-shimmer" aria-hidden="true"></div>
                         <div class="project-img-wrap">
-                            <img src="screenshots/home3.png" alt="ZipLink — Secure File Sharing" loading="lazy">
+                            <img src="screenshots/home3.webp"
+                                alt="ZipLink temporary file sharing prototype interface"
+                                width="1120" height="544" loading="lazy" decoding="async">
+                            <span class="project-status-badge project-status-badge--proto">Prototype</span>
                         </div>
                         <div class="project-body">
                             <h3>ZipLink</h3>
-                            <p class="project-tagline">Secure, temporary file-sharing with encryption and QR-based access.</p>
-                            <div class="project-section"><strong>The Problem</strong>
-                                <p>Users need a simple, secure way to share files without accounts.</p>
+                            <p class="project-tagline">Prototype exploring temporary, password-protected file sharing with browser-side encryption.</p>
+                            <div class="project-section">
+                                <strong>Key Capabilities</strong>
+                                <p>File uploads and downloads with Multer, temporary expiry concepts, optional password protection, QR-based sharing, and browser-side Web Crypto AES-GCM encryption.</p>
                             </div>
-                            <div class="project-section"><strong>My Solution</strong>
-                                <p>Implemented end-to-end encryption, password protection, and automatic cleanup services.</p>
-                            </div>
+                            <p class="project-note">Prototype exploring encrypted sharing &mdash; not independently audited or verified for production security guarantees.</p>
                             <div class="project-tags">
-                                <span>Node.js</span><span>Express.js</span><span>Tailwind</span><span>JavaScript</span>
+                                <span>Node.js</span><span>Express</span><span>Multer</span><span>JavaScript</span><span>Web Crypto API</span>
                             </div>
                             <div class="project-links">
-                                <button class="project-link btn-open-modal" data-id="ziplink"><i class="bi bi-eye"></i> Quick View</button>
-                                <a href="https://github.com/rimuru2725/ZipLink" class="project-link" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+                                <button type="button" class="project-link btn-open-modal" data-id="ziplink">
+                                    <i class="bi bi-eye" aria-hidden="true"></i> Details
+                                </button>
+                                <a href="https://github.com/rimuru2725/ZipLink" class="project-link"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github" aria-hidden="true"></i> GitHub
+                                </a>
                             </div>
                         </div>
-                    </div>
+                    </article>
 
                     <!-- SplitEase -->
-                    <div class="project-card" id="projectSplitEase" data-category="fullstack" data-id="splitease">
-                        <div class="project-card-shimmer"></div>
+                    <article class="project-card" id="projectSplitEase" data-category="fullstack" data-id="splitease">
+                        <div class="project-card-shimmer" aria-hidden="true"></div>
                         <div class="project-img-wrap">
-                            <img src="screenshots/home4.png" alt="SplitEase — Smart Expense Tracker" loading="lazy">
+                            <img src="screenshots/home4.webp"
+                                alt="SplitEase group expense tracker analytics dashboard"
+                                width="1120" height="569" loading="lazy" decoding="async">
+                            <span class="project-status-badge">Personal Project</span>
                         </div>
                         <div class="project-body">
                             <h3>SplitEase</h3>
-                            <p class="project-tagline">Group expense tracker designed for simple settlements and budgeting.</p>
-                            <div class="project-section"><strong>The Problem</strong>
-                                <p>Groups struggle to track shared expenses and settle dues transparently.</p>
-                            </div>
-                            <div class="project-section"><strong>My Solution</strong>
-                                <p>Built multi-environment Node.js app with planned payment settlements and budget alerts.</p>
+                            <p class="project-tagline">Group expense tracker with custom splits, budget alerts, settlements, and recurring workflows.</p>
+                            <div class="project-section">
+                                <strong>Current Implementation</strong>
+                                <p>Reflects the newer <code>splitease/</code> Next.js application featuring Recharts dashboards, Zod validation, JWT auth, and libSQL/Turso support (alongside an older Express/SQLite version in the same repo).</p>
                             </div>
                             <div class="project-tags">
-                                <span>Node.js</span><span>Express.js</span><span>Bootstrap</span><span>SQLite</span>
+                                <span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>libSQL / Turso</span><span>Zod</span><span>JWT</span><span>bcryptjs</span><span>Recharts</span>
                             </div>
                             <div class="project-links">
-                                <button class="project-link btn-open-modal" data-id="splitease"><i class="bi bi-eye"></i> Quick View</button>
-                                <a href="https://split-ease-ruby.vercel.app/" class="project-link" target="_blank"><i class="bi bi-globe"></i> Live Demo</a>
+                                <button type="button" class="project-link btn-open-modal" data-id="splitease">
+                                    <i class="bi bi-eye" aria-hidden="true"></i> Details
+                                </button>
+                                <a href="https://github.com/rimuru2725/SplitEase" class="project-link"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github" aria-hidden="true"></i> GitHub
+                                </a>
+                                <a href="https://split-ease-ruby.vercel.app/" class="project-link"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Live Demo
+                                </a>
                             </div>
                         </div>
-                    </div>
+                    </article>
                 </div>
 
-                <!-- GitHub / Dev Metrics -->
-                <div class="dev-metrics" id="githubStats">
-                    <div class="section-header">
-                        <span class="section-tag">Metrics</span>
-                        <h2 class="section-title">Dev <span class="gradient-text">Stats</span></h2>
-                        <div class="section-line"></div>
-                    </div>
-                    <div class="metrics-grid">
-                        <div class="metric-card glass-card" id="metricRepos">
-                            <h4>Repositories</h4>
-                            <p class="metric-value">—</p>
-                        </div>
-                        <div class="metric-card glass-card" id="metricFollowers">
-                            <h4>Followers</h4>
-                            <p class="metric-value">—</p>
-                        </div>
-                        <div class="metric-card glass-card" id="metricLanguages">
-                            <h4>Top Languages</h4>
-                            <p class="metric-value">—</p>
-                        </div>
-                    </div>
-                </div>
-                </div>
+                <p class="no-projects-msg" id="noProjectsMsg" hidden>No matching projects found. Try clearing your search or selecting a different category.</p>
+                
             </div>
         </section>
 
@@ -655,68 +738,50 @@
         <section id="contact" class="section contact">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Say Hello</span>
+                    <span class="section-tag">Connect</span>
                     <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
                     <div class="section-line"></div>
                 </div>
 
+                <div class="contact-cta glass-card">
+                    <p class="contact-intro">
+                        I'm happy to connect with engineers, recruiters, and builders interested in DevOps, cloud infrastructure, platform engineering, and backend development. The most reliable way to reach me is by email or LinkedIn.
+                    </p>
+                    <div class="contact-cta-actions">
+                        <button type="button" class="btn btn--primary" id="btnOpenContactModal">
+                            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                            <span>Email Vivek</span>
+                        </button>
+                        <button type="button" class="btn btn--secondary" id="btnCopyEmail">
+                            <i class="bi bi-clipboard" aria-hidden="true"></i>
+                            <span id="copyEmailLabel">Copy Email</span>
+                        </button>
+                        <a href="https://drive.google.com/file/d/1s27WrxsVYWHomYKZEhq-xdw8_v-rSieZ/view?usp=sharing"
+                            class="btn btn--glass" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-file-earmark-person" aria-hidden="true"></i>
+                            <span>View Resume</span>
+                        </a>
+                    </div>
+                </div>
+
                 <div class="contact-cards" id="contactCards">
                     <a href="mailto:vikysharma644@gmail.com" class="contact-card glass-card" id="contactEmail">
-                        <div class="contact-card-icon"><i class="bi bi-envelope-paper-heart-fill"></i></div>
+                        <div class="contact-card-icon" aria-hidden="true"><i class="bi bi-envelope-at-fill"></i></div>
                         <h3>Email</h3>
                         <p>vikysharma644@gmail.com</p>
                     </a>
                     <a href="https://www.linkedin.com/in/vivek-sharma-06219a28b/" target="_blank"
-                        class="contact-card glass-card" id="contactLinkedIn">
-                        <div class="contact-card-icon"><i class="bi bi-linkedin"></i></div>
+                        rel="noopener noreferrer" class="contact-card glass-card" id="contactLinkedIn">
+                        <div class="contact-card-icon" aria-hidden="true"><i class="bi bi-linkedin"></i></div>
                         <h3>LinkedIn</h3>
-                        <p>Connect with me</p>
+                        <p>vivek-sharma-06219a28b</p>
                     </a>
-                    <a href="https://github.com/rimuru2725" target="_blank" class="contact-card glass-card"
-                        id="contactGitHub">
-                        <div class="contact-card-icon"><i class="bi bi-github"></i></div>
+                    <a href="https://github.com/rimuru2725" target="_blank" rel="noopener noreferrer"
+                        class="contact-card glass-card" id="contactGitHub">
+                        <div class="contact-card-icon" aria-hidden="true"><i class="bi bi-github"></i></div>
                         <h3>GitHub</h3>
-                        <p>Check my repositories</p>
+                        <p>github.com/rimuru2725</p>
                     </a>
-                    <a href="https://wa.me/919518029569" target="_blank" class="contact-card glass-card" id="contactWhatsApp">
-                        <div class="contact-card-icon"><i class="bi bi-whatsapp"></i></div>
-                        <h3>WhatsApp</h3>
-                        <p>+91 95180 29569</p>
-                    </a>
-                    <a href="https://instagram.com/_vivek25__" target="_blank" class="contact-card glass-card" id="contactInsta">
-                        <div class="contact-card-icon"><i class="bi bi-instagram"></i></div>
-                        <h3>Instagram</h3>
-                        <p>@_vivek25__</p>
-                    </a>
-                </div>
-
-                <div class="contact-form-wrap glass-card" id="contactFormWrap">
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="nameInput" placeholder=" " required autocomplete="name">
-                            <label for="nameInput">Your Name</label>
-                            <div class="form-line"></div>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="emailInput" placeholder=" " required autocomplete="email">
-                            <label for="emailInput">Your Email</label>
-                            <div class="form-line"></div>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" id="subjectInput" placeholder=" " required>
-                            <label for="subjectInput">Subject</label>
-                            <div class="form-line"></div>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="messageInput" placeholder=" " rows="5" required></textarea>
-                            <label for="messageInput">Your Message</label>
-                            <div class="form-line"></div>
-                        </div>
-                        <button type="submit" class="btn btn--primary btn--submit" id="submitBtn">
-                            <span>Send Message</span>
-                            <i class="bi bi-send-fill"></i>
-                        </button>
-                    </form>
                 </div>
             </div>
         </section>
@@ -725,90 +790,154 @@
     <!-- ============ FOOTER ============ -->
     <footer class="footer">
         <div class="container footer-inner">
-            <p>&copy; <span id="currentYear"></span> Vivek Sharma. Crafted with <i class="bi bi-heart-fill"
-                    style="color:var(--accent-violet)"></i></p>
+            <p>&copy; <span id="currentYear"></span> Vivek Sharma &nbsp;&bull;&nbsp; Associate DevOps Engineer &nbsp;&bull;&nbsp; Built with <span class="footer-accent">HTML, CSS &amp; Vanilla JS</span></p>
             <div class="footer-links">
-                <a href="https://github.com/rimuru2725" target="_blank" aria-label="GitHub"><i
-                        class="bi bi-github"></i></a>
-                <a href="https://www.linkedin.com/in/vivek-sharma-06219a28b/" target="_blank" aria-label="LinkedIn"><i
-                        class="bi bi-linkedin"></i></a>
-                <a href="mailto:vikysharma644@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+                <a href="https://github.com/rimuru2725" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="bi bi-github" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/vivek-sharma-06219a28b/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                    <i class="bi bi-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="mailto:vikysharma644@gmail.com" aria-label="Email">
+                    <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                </a>
             </div>
         </div>
     </footer>
 
-    <!-- ============ INTERACTIVE CLI TERMINAL MODAL ============ -->
-    <div class="modal-overlay" id="terminalModal" aria-hidden="true">
-        <div class="terminal-window">
-            <div class="terminal-bar">
-                <div class="terminal-dots">
-                    <span class="dot dot-close" id="termClose"></span>
-                    <span class="dot dot-min"></span>
-                    <span class="dot dot-max"></span>
-                </div>
-                <div class="terminal-title"><i class="bi bi-terminal"></i> vivek@devops-cluster:~ (bash)</div>
-                <div class="terminal-shortcut">Esc to close</div>
-            </div>
-            <div class="terminal-scanline"></div>
-            <div class="terminal-body" id="terminalOutput">
-                <div class="term-line term-welcome">
-                    <span>⚡ Vivek Sharma DevOps Interactive Shell [v2.4.0]</span><br>
-                    <span>Type <strong class="term-highlight">'help'</strong> to view available commands or try <strong class="term-highlight">'kubectl get pods'</strong>, <strong class="term-highlight">'terraform plan'</strong>, <strong class="term-highlight">'sudo hire'</strong>.</span>
-                </div>
-            </div>
-            <div class="terminal-prompt-bar">
-                <span class="term-prompt-user">vivek@devops-cluster:~$</span>
-                <input type="text" id="terminalInput" autocomplete="off" spellcheck="false" placeholder="type command here..." aria-label="Terminal command input">
-            </div>
-        </div>
-    </div>
-
-    <!-- ============ COMMAND PALETTE ============ -->
-    <div class="modal-overlay" id="cmdPalette" aria-hidden="true">
+    <!-- ============ QUICK NAVIGATION COMMAND PALETTE ============ -->
+    <div class="modal-overlay" id="cmdPalette" role="dialog" aria-modal="true"
+        aria-labelledby="cmdPaletteLabel" aria-hidden="true">
         <div class="cmd-box glass-card">
             <div class="cmd-search-wrap">
-                <i class="bi bi-search"></i>
-                <input type="text" id="cmdInput" placeholder="Type a command or search section (e.g. Projects, Skills, Resume)..." autocomplete="off">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <label id="cmdPaletteLabel" for="cmdInput" class="sr-only">Quick navigation search</label>
+                <input type="text" id="cmdInput"
+                    placeholder="Jump to a section or action (e.g. Workflow, Projects, Resume)..."
+                    autocomplete="off">
                 <span class="cmd-kbd">ESC</span>
             </div>
-            <div class="cmd-results" id="cmdResults">
-                <div class="cmd-group-label">Quick Navigation</div>
-                <div class="cmd-item active" data-action="nav" data-target="#home"><i class="bi bi-house"></i> Home</div>
-                <div class="cmd-item" data-action="nav" data-target="#about"><i class="bi bi-person"></i> About Vivek</div>
-                <div class="cmd-item" data-action="nav" data-target="#journey"><i class="bi bi-briefcase"></i> Experience Journey</div>
-                <div class="cmd-item" data-action="nav" data-target="#skills"><i class="bi bi-code-slash"></i> Technical Skills</div>
-                <div class="cmd-item" data-action="nav" data-target="#infrastructure"><i class="bi bi-cpu"></i> DevOps Architecture</div>
-                <div class="cmd-item" data-action="nav" data-target="#projects"><i class="bi bi-folder"></i> Featured Projects</div>
-                <div class="cmd-item" data-action="nav" data-target="#contact"><i class="bi bi-envelope"></i> Contact Me</div>
-                <div class="cmd-group-label">Interactive Actions</div>
-                <div class="cmd-item" data-action="terminal"><i class="bi bi-terminal"></i> Open Interactive DevOps CLI Shell</div>
-                <div class="cmd-item" data-action="theme"><i class="bi bi-palette"></i> Toggle Color Theme</div>
-                <div class="cmd-item" data-action="resume"><i class="bi bi-file-earmark-pdf"></i> Open Resume PDF</div>
-                <div class="cmd-item" data-action="github"><i class="bi bi-github"></i> Visit GitHub Profile</div>
+            <div class="cmd-results" id="cmdResults" role="listbox" aria-label="Navigation actions">
+                <div class="cmd-group-label" role="presentation">Quick Navigation</div>
+                <button type="button" class="cmd-item active" role="option" aria-selected="true" data-action="nav" data-target="#home">
+                    <i class="bi bi-house" aria-hidden="true"></i> Home
+                </button>
+                <button type="button" class="cmd-item" role="option" aria-selected="false" data-action="nav" data-target="#about">
+                    <i class="bi bi-person" aria-hidden="true"></i> About Me
+                </button>
+                <button type="button" class="cmd-item" role="option" aria-selected="false" data-action="nav" data-target="#journey">
+                    <i class="bi bi-briefcase" aria-hidden="true"></i> Experience &amp; Education
+                </button>
+                <button type="button" class="cmd-item" role="option" aria-selected="false" data-action="nav" data-target="#skills">
+                    <i class="bi bi-layers" aria-hidden="true"></i> Technical Landscape
+                </button>
+                <button type="button" class="cmd-item" role="option" aria-selected="false" data-action="nav" data-target="#infrastructure">
+                    <i class="bi bi-diagram-3" aria-hidden="true"></i> Interactive CI/CD Workflow
+                </button>
+                <button type="button" class="cmd-item" role="option" aria-selected="false" data-action="nav" data-target="#projects">
+                    <i class="bi bi-folder" aria-hidden="true"></i> Selected Projects &amp; Prototypes
+                </button>
+                <button type="button" class="cmd-item" role="option" aria-selected="false" data-action="nav" data-target="#contact">
+                    <i class="bi bi-envelope" aria-hidden="true"></i> Contact
+                </button>
+                <div class="cmd-group-label" role="presentation">Quick Actions</div>
+                <button type="button" class="cmd-item" role="option" aria-selected="false" data-action="theme">
+                    <i class="bi bi-palette" aria-hidden="true"></i> Toggle Color Theme
+                </button>
+                <button type="button" class="cmd-item" role="option" aria-selected="false" data-action="contact-modal">
+                    <i class="bi bi-send" aria-hidden="true"></i> Send Message to Vivek
+                </button>
+                <button type="button" class="cmd-item" role="option" aria-selected="false" data-action="copy-email">
+                    <i class="bi bi-clipboard" aria-hidden="true"></i> Copy Email Address
+                </button>
+                <button type="button" class="cmd-item" role="option" aria-selected="false" data-action="resume">
+                    <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Open Resume PDF
+                </button>
+                <button type="button" class="cmd-item" role="option" aria-selected="false" data-action="github">
+                    <i class="bi bi-github" aria-hidden="true"></i> Visit GitHub Profile
+                </button>
             </div>
         </div>
     </div>
 
     <!-- ============ PROJECT DETAIL MODAL ============ -->
-    <div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true"
+        aria-labelledby="projectModalTitle" aria-hidden="true">
         <div class="project-modal-card glass-card">
-            <button class="modal-close-btn" id="projectModalClose" aria-label="Close modal"><i class="bi bi-x-lg"></i></button>
-            <div class="project-modal-body" id="projectModalContent">
-                <!-- Dynamically injected content -->
+            <button type="button" class="modal-close-btn" id="projectModalClose" aria-label="Close project details">
+                <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+            <div class="project-modal-body" id="projectModalContent"></div>
+        </div>
+    </div>
+
+    <!-- ============ CONTACT EMAIL MODAL (WEB3FORMS) ============ -->
+    <div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true"
+        aria-labelledby="contactModalTitle" aria-hidden="true">
+        <div class="contact-modal-card glass-card">
+            <button type="button" class="modal-close-btn" id="contactModalClose" aria-label="Close contact form">
+                <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+            <div class="contact-modal-header">
+                <h2 id="contactModalTitle">Send a Message</h2>
+                <p>Messages are delivered to <strong>vikysharma644@gmail.com</strong> via Web3Forms.</p>
             </div>
+            <form id="contactForm" class="contact-modal-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+                <input type="hidden" name="access_key" value="78a4930f-a679-463f-8e34-b19a02e794bf">
+                <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                <input type="checkbox" name="botcheck" class="contact-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                <div class="contact-field-row">
+                    <div class="contact-field">
+                        <label for="contactName">Your Name <span aria-hidden="true">*</span></label>
+                        <input type="text" id="contactName" name="name" required autocomplete="name"
+                            maxlength="100" placeholder="Jane Doe">
+                    </div>
+                    <div class="contact-field">
+                        <label for="contactEmailInput">Your Email <span aria-hidden="true">*</span></label>
+                        <input type="email" id="contactEmailInput" name="email" required autocomplete="email"
+                            maxlength="160" placeholder="jane@example.com">
+                    </div>
+                </div>
+
+                <div class="contact-field">
+                    <label for="contactSubject">Subject</label>
+                    <input type="text" id="contactSubject" name="subject" maxlength="160"
+                        placeholder="Role opportunity, collaboration, or quick hello">
+                </div>
+
+                <div class="contact-field">
+                    <label for="contactMessage">Message <span aria-hidden="true">*</span></label>
+                    <textarea id="contactMessage" name="message" rows="5" required minlength="10"
+                        maxlength="4000" placeholder="Write your message here..."></textarea>
+                </div>
+
+                <div class="contact-form-status" id="contactFormStatus" role="status" aria-live="polite" hidden></div>
+
+                <div class="contact-modal-actions">
+                    <button type="submit" class="btn btn--primary" id="contactSubmitBtn">
+                        <i class="bi bi-send-fill" aria-hidden="true"></i>
+                        <span id="contactSubmitLabel">Send Message</span>
+                    </button>
+                    <a href="mailto:vikysharma644@gmail.com" class="contact-mailto-fallback">
+                        <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                        <span>Use email app instead</span>
+                    </a>
+                </div>
+            </form>
         </div>
     </div>
 
     <!-- ============ TOAST NOTIFICATION CONTAINER ============ -->
-    <div class="toast-container" id="toastContainer"></div>
+    <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
 
     <!-- ============ SCRIPTS ============ -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script src="script.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script defer src="script.js"></script>
 </body>
 
 </html>
