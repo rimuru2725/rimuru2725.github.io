@@ -7,7 +7,7 @@
   "use strict";
 
   const EMAIL_ADDRESS = "vikysharma644@gmail.com";
-  const RESUME_URL = "https://drive.google.com/file/d/1s27WrxsVYWHomYKZEhq-xdw8_v-rSieZ/view?usp=sharing";
+  const RESUME_URL = "https://drive.google.com/file/d/1pvI7WLxbsBXQDKs5vn1Cu9C-skKc_ysC/view?usp=sharing";
   const GITHUB_URL = "https://github.com/rimuru2725";
 
   const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -439,6 +439,16 @@
       opacity: 0,
       duration: 0.55,
       stagger: 0.1,
+      ease: "power2.out",
+      clearProps: "transform,opacity",
+    });
+
+    gsap.from(".cred-card", {
+      scrollTrigger: { trigger: "#certifications", start: "top 86%", once: true },
+      y: 24,
+      opacity: 0,
+      duration: 0.55,
+      stagger: 0.08,
       ease: "power2.out",
       clearProps: "transform,opacity",
     });
